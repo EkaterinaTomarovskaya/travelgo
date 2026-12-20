@@ -55,9 +55,63 @@ Frontend и backend являются отдельными приложениям
 
 ```text
 travelgo/
-├── frontend/       # React + TypeScript
-├── backend/        # Laravel REST API
-└── README.md
+│
+├── frontend/                         # Клиентская часть (React + TypeScript)
+│   │
+│   ├── public/                       # Статические файлы и изображения
+│   │   └── images/                   # Изображения стран, городов, отелей и главной страницы
+│   │
+│   ├── src/
+│   │   ├── assets/                   # Ресурсы приложения
+│   │   ├── components/               # Переиспользуемые компоненты интерфейса
+│   │   ├── contexts/                 # Глобальное состояние приложения
+│   │   ├── hooks/                    # Пользовательские React-хуки
+│   │   ├── pages/                    # Страницы приложения
+│   │   ├── services/                 # Работа с REST API
+│   │   ├── types/                    # TypeScript-типы и интерфейсы
+│   │   ├── App.tsx                   # Маршрутизация приложения
+│   │   ├── App.css                   # Стили приложения
+│   │   ├── index.css                 # Глобальные стили и Tailwind CSS
+│   │   └── main.tsx                  # Точка входа приложения
+│   │
+│   ├── index.html                    # HTML-шаблон
+│   ├── package.json                  # Зависимости и команды npm
+│   ├── package-lock.json
+│   ├── vite.config.ts                # Конфигурация Vite
+│   ├── tsconfig.json                 # Конфигурация TypeScript
+│   └── eslint.config.js              # Настройки ESLint
+│
+├── backend/                          # Серверная часть (PHP + Laravel)
+│   │
+│   ├── app/
+│   │   ├── Http/
+│   │   │   ├── Controllers/           # Контроллеры API
+│   │   │   ├── Middleware/            # Промежуточная обработка запросов
+│   │   │   └── Requests/              # Валидация входящих запросов
+│   │   │
+│   │   ├── Models/                    # Модели и связи Eloquent ORM
+│   │   └── Providers/                 # Провайдеры приложения
+│   │
+│   ├── bootstrap/                    # Инициализация Laravel
+│   ├── config/                       # Конфигурационные файлы
+│   ├── database/
+│   │   ├── factories/                # Фабрики данных
+│   │   ├── migrations/               # Миграции базы данных
+│   │   └── seeders/                  # Заполнение демонстрационными данными
+│   │
+│   ├── public/                       # Публичная точка входа backend
+│   ├── resources/                    # Ресурсы и шаблоны Laravel
+│   ├── routes/                       # API- и веб-маршруты
+│   ├── storage/                      # Логи, кэш и служебные файлы
+│   ├── tests/                        # Автоматизированные тесты
+│   │
+│   ├── .env.example                  # Пример настроек окружения
+│   ├── artisan                       # Консольная утилита Laravel
+│   ├── composer.json                 # PHP-зависимости
+│   ├── composer.lock
+│   └── travelgo_schema.sql           # SQL-схема базы данных
+│
+└── README.md                         # Документация проекта
 ```
 
 ## Установка и запуск
